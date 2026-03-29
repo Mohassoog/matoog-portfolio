@@ -49,14 +49,16 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.innerHTML = 'جاري الإرسال... <i class="fas fa-spinner fa-spin"></i>';
 
             try {
-                const formData = new FormData(contactForm);
-                
-                // إرسال البيانات بتنسيق URLSearchParams لضمان توافق Netlify
-                const response = await fetch(contactForm.getAttribute('action') || "/", {
-                    method: 'POST',
-                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-                    body: new URLSearchParams(formData).toString()
-                });
+               const formData = new FormData(contactForm);
+
+// مهم جداً 👇
+formData.append("form-name", "contact");
+
+const response = await fetch("/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(formData).toString()
+});
                 
                 if (response.ok) {
                     alert('✅ تم إرسال رسالتك بنجاح! سأتواصل معك في أقرب وقت.');
