@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     // استخدام Typed.js للقسم الرئيسي
     new Typed('#typing-text', {
-        strings: ["Web Developer", "Graphic Design", "Directing Videos", "Editing Videos"],
+        strings: ["مطور مواقع وأنظمة", "مصمم جرافيك", "مونتاج وموشن جرافيك", "تحليل بيانات وExcel", "تسويق رقمي"],
         typeSpeed: 70,
         backSpeed: 40,
         loop: true
@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // استخدام Typed.js لقسم "عني"
     new Typed('#about-typing-id', {
-        strings: ["Web Development", "Graphic Designer", "Creative Director", "Video Editing"],
+        strings: ["مهندس برمجيات", "مصمم جرافيك", "مخرج إعلانات", "محلل بيانات"],
         typeSpeed: 60,
         backSpeed: 30,
         loop: true
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if(top >= offset && top < offset + height) {
                 navLinks.forEach(links => {
                     links.classList.remove('active');
-                    document.querySelector('.navbar a[href*=' + id + ']').classList.add('active');
+                    document.querySelector('.navbar a[href*=' + id + ']')?.classList.add('active');
                 });
             };
         });
