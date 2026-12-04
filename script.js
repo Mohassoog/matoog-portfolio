@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     // استخدام Typed.js للقسم الرئيسي
     new Typed('#typing-text', {
-        strings: ["مطور مواقع وأنظمة", "مصمم جرافيك", "مونتاج وموشن جرافيك", "تحليل بيانات وExcel", "تسويق رقمي"],
+        strings: ["مهندس اتصالات", "مطور مواقع وأنظمة", "مصمم جرافيك", "مونتاج وموشن جرافيك", "تحليل بيانات وExcel", "تسويق رقمي"],
         typeSpeed: 70,
         backSpeed: 40,
         loop: true
@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // استخدام Typed.js لقسم "عني"
     new Typed('#about-typing-id', {
-        strings: ["مهندس برمجيات", "مصمم جرافيك", "مخرج إعلانات", "محلل بيانات"],
+        strings: ["مهندس اتصالات", "مهندس برمجيات", "مصمم جرافيك", "مخرج إعلانات", "محلل بيانات"],
         typeSpeed: 60,
         backSpeed: 30,
         loop: true

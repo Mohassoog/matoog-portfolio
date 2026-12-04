@@ -170,6 +170,12 @@ nav ul li a:hover {
     text-shadow: 2px 2px #00f2ea, -2px -2px #ff0050;
 }
 
+/* لينكدإن - أزرق */
+.social-links a .fa-linkedin-in:hover {
+    color: #0A66C2;
+    text-shadow: 0 0 15px #0A66C2;
+}
+
 /* واتساب - أخضر */
 .social-links a .fa-whatsapp:hover {
     color: #25D366;
@@ -969,6 +975,17 @@ nav ul li a:hover {
 .navbar.active {
     height: auto; /* تفتح على قدر الروابط */
     padding: 20px 0;
+}
+
+/* روابط القائمة تحت بعض في الموبايل عشان ما تنقطع */
+.navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.navbar ul li {
+    margin: 0;
 }
     /* 1. تصفير أي هوامش جانبية قد تكون مسببة للميلان */
     html, body {
